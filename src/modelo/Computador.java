@@ -5,8 +5,9 @@ public class Computador extends PadreElec{
     
     protected String cablePoder, provedor;
 
-    public Computador(String nombre, String marca, int precio, int serial, String cablePoder, String provedor) {
-        super(nombre, marca, precio, serial);
+    public Computador(String nombre, String marca, int serial, int id, float precio, String cablePoder,
+            String provedor) {
+        super(nombre, marca, serial, id, precio);
         this.cablePoder = cablePoder;
         this.provedor = provedor;
     }
@@ -29,10 +30,9 @@ public class Computador extends PadreElec{
 
     @Override
     public String toString() {
-        return "computador{" + "cablePoder=" + cablePoder + ", provedor=" + provedor + '}';
+        return "Computador [nombre=" + nombre + ", marca=" + marca + ", cablePoder=" + cablePoder + ", provedor="
+                + provedor + ", serial=" + serial + ", id=" + id + ", precio=" + precio + "]";
     }
-    
-    
-    
-    
+
+
 }

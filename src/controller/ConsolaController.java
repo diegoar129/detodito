@@ -15,7 +15,7 @@ public class ConsolaController {
         this.serial = 1;
     }
 
-    public Boolean agregarConsola(String nombre, String marca, int precio, String cablePoder, String cableAux){
+    public Boolean agregarConsola(String nombre, String marca, int id, float precio, String cablePoder, String cableAux){
 
         if (nombre == null || nombre.trim().isEmpty()){
             return false;
@@ -24,7 +24,7 @@ public class ConsolaController {
             return false;
         }
         
-        Consola consolaNuevo = new Consola(nombre, marca, precio, serial, cablePoder, cableAux);
+        Consola consolaNuevo = new Consola(nombre, marca, id, serial, precio, cablePoder, cableAux);
         Boolean agregado = consolas.add(consolaNuevo);
         
         if (agregado) serial++;

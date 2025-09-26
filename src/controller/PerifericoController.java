@@ -15,7 +15,7 @@ public class PerifericoController {
         this.serial = 1;
     }
 
-    public Boolean agregarPeriferico(String nombre, String marca, int precio, String subCategorias){
+    public Boolean agregarPeriferico(String nombre, String marca, int id, float precio, String subCategorias){
 
         if (nombre == null || nombre.trim().isEmpty()){
             return false;
@@ -24,7 +24,7 @@ public class PerifericoController {
             return false;   
         }
 
-        Periferico perifericoNuevo = new Periferico(nombre, marca, precio, serial, subCategorias);
+        Periferico perifericoNuevo = new Periferico(nombre, marca, serial, id, precio, subCategorias);
         Boolean agregado = perifericos.add(perifericoNuevo);
 
         if (agregado) serial++;

@@ -15,7 +15,7 @@ public class PortatilController {
         this.serial = 1;
     }
 
-    public Boolean agregarConsola(String nombre, String marca, int precio, String cablePoder, String cableAux, String bateria, String pantalla){
+    public Boolean agregarConsola(String nombre, String marca, int id, float precio, String cablePoder, String cableAux, String bateria, String pantalla){
 
         if (nombre == null || nombre.trim().isEmpty()){
             return false;
@@ -24,7 +24,7 @@ public class PortatilController {
             return false;
         }
         
-        Portatil portatilNuevo = new Portatil(nombre, marca, precio, serial, cablePoder, cableAux, bateria, pantalla);
+        Portatil portatilNuevo = new Portatil(nombre, marca, id, serial, precio, cablePoder, cableAux, bateria, pantalla);
         Boolean agregado = portatiles.add(portatilNuevo);
         
         if (agregado) serial++;

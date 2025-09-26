@@ -4,9 +4,9 @@ package modelo;
 public class Periferico extends PadreElec{
     
     protected String subCategorias;
-
-    public Periferico(String nombre, String marca, int precio, int serial, String subCategorias) {
-        super(nombre, marca, precio, serial);
+    
+    public Periferico(String nombre, String marca, int serial, int id, float precio, String subCategorias) {
+        super(nombre, marca, serial, id, precio);
         this.subCategorias = subCategorias;
     }
 
@@ -20,8 +20,10 @@ public class Periferico extends PadreElec{
 
     @Override
     public String toString() {
-        return "periferico{" + "subCategorias=" + subCategorias + '}';
+        return "Periferico [nombre=" + nombre + ", marca=" + marca + ", subCategorias=" + subCategorias + ", serial="
+                + serial + ", id=" + id + ", precio=" + precio + "]";
     }
+
     
     
 }

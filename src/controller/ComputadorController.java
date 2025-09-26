@@ -4,7 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import modelo.Computador;
-
+ 
 public class ComputadorController {
 
     private List<Computador> computadores;
@@ -15,7 +15,7 @@ public class ComputadorController {
         this.serial = 1;
     }
     
-    public Boolean agregarComputador(String nombre, String marca, int precio, String cablePoder, String provedor){
+    public Boolean agregarComputador(String nombre, String marca, int id, float precio, String cablePoder, String provedor){
 
         if (nombre == null || nombre.trim().isEmpty()){
             return false;
@@ -24,10 +24,18 @@ public class ComputadorController {
             return false;
         }
 
-        Computador computadorNuevo = new Computador(nombre, marca, precio, serial, cablePoder, provedor);
+        Computador computadorNuevo = new Computador(nombre, marca, id, serial, precio, cablePoder, provedor);
         Boolean agregado = computadores.add(computadorNuevo);
 
         if (agregado) serial++;
         return agregado;
+    }
+
+    public Boolean mostrarComputador(){
+
+        for (Computador computador : computadores) {
+            System.out.println(computador);
+        }
+        return true;
     }
 }

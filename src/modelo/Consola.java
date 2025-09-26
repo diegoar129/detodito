@@ -5,8 +5,8 @@ public class Consola extends PadreElec{
     
     private String cablePoder, cableAux;
 
-    public Consola(String nombre, String marca, int precio, int serial, String cablePoder, String cableAux) {
-        super(nombre, marca, precio, serial);
+    public Consola(String nombre, String marca, int serial, int id, float precio, String cablePoder, String cableAux) {
+        super(nombre, marca, serial, id, precio);
         this.cablePoder = cablePoder;
         this.cableAux = cableAux;
     }
@@ -29,8 +29,11 @@ public class Consola extends PadreElec{
 
     @Override
     public String toString() {
-        return "consola{" + "cablePoder=" + cablePoder + ", cableAux=" + cableAux + '}';
+        return "Consola [nombre=" + nombre + ", cablePoder=" + cablePoder + ", marca=" + marca + ", cableAux="
+                + cableAux + ", serial=" + serial + ", id=" + id + ", precio=" + precio + "]";
     }
+
+    
     
     
 }

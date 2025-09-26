@@ -5,9 +5,9 @@ public class Portatil extends Consola{
     
     private String bateria, pantalla;
 
-    public Portatil(String nombre, String marca, int precio, int serial, String cablePoder, String cableAux,
+    public Portatil(String nombre, String marca, int serial, int id, float precio, String cablePoder, String cableAux,
             String bateria, String pantalla) {
-        super(nombre, marca, precio, serial, cablePoder, cableAux);
+        super(nombre, marca, serial, id, precio, cablePoder, cableAux);
         this.bateria = bateria;
         this.pantalla = pantalla;
     }
@@ -30,8 +30,10 @@ public class Portatil extends Consola{
 
     @Override
     public String toString() {
-        return "portatil{" + "bateria=" + bateria + ", pantalla=" + pantalla + '}';
+        return "Portatil [nombre=" + nombre + ", bateria=" + bateria + ", marca=" + marca + ", pantalla=" + pantalla
+                + ", serial=" + serial + ", id=" + id + ", precio=" + precio + "]";
     }
+
     
     
 }
